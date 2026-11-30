@@ -1,8 +1,8 @@
 diff --git a/rust/private/rustc.bzl b/rust/private/rustc.bzl
-index 3b877b3..fa2e6c6 100644
+index 499c44e..850d516 100644
 --- a/rust/private/rustc.bzl
 +++ b/rust/private/rustc.bzl
-@@ -1617,11 +1617,30 @@ def construct_arguments(
+@@ -1635,11 +1635,30 @@ def construct_arguments(
                  if sdkroot != None:
                      env["SDKROOT"] = sdkroot
  
@@ -39,7 +39,7 @@ index 3b877b3..fa2e6c6 100644
              # Split link args into individual "--codegen=link-arg=" flags to handle nested spaces.
              # Additional context: https://github.com/rust-lang/rust/pull/36574
 diff --git a/util/process_wrapper/main.rs b/util/process_wrapper/main.rs
-index 4da5f99..1f5ef95 100644
+index 60a6a26..faaadb2 100644
 --- a/util/process_wrapper/main.rs
 +++ b/util/process_wrapper/main.rs
 @@ -13,6 +13,7 @@
@@ -50,7 +50,7 @@ index 4da5f99..1f5ef95 100644
  mod options;
  mod output;
  mod rustc;
-@@ -381,6 +382,10 @@ fn check_output_for_working_dir(
+@@ -383,6 +384,10 @@ fn check_output_for_working_dir(
  }
  
  fn main() -> Result<(), ProcessWrapperError> {
@@ -58,9 +58,9 @@ index 4da5f99..1f5ef95 100644
 +        exit(code);
 +    }
 +
-     let opts = options().map_err(|e| ProcessWrapperError(e.to_string()))?;
- 
-     let (child_arguments, dep_dir_cleanup) =
+     if std::env::args().nth(1).as_deref() == Some("--resolve-stamp-env") {
+         return stamp_env::resolve(std::env::args().skip(2)).map_err(ProcessWrapperError);
+     }
 diff --git a/util/process_wrapper/msvc_link.rs b/util/process_wrapper/msvc_link.rs
 new file mode 100644
 index 0000000..2350855
@@ -393,7 +393,7 @@ index 0000000..2350855
 +    }
 +}
 diff --git a/util/process_wrapper/options.rs b/util/process_wrapper/options.rs
-index 677a190..9630a1f 100644
+index dae8b41..d2b1de5 100644
 --- a/util/process_wrapper/options.rs
 +++ b/util/process_wrapper/options.rs
 @@ -6,6 +6,7 @@ use std::io::{self, Write};
@@ -410,9 +410,9 @@ index 677a190..9630a1f 100644
      let mut require_explicit_unstable_features = None;
 +    let mut msvc_linker = None;
      flags.define_repeated_flag("--subst", "", &mut subst_mapping_raw);
-     flags.define_flag("--stable-status-file", "", &mut stable_status_file_raw);
      flags.define_flag("--volatile-status-file", "", &mut volatile_status_file_raw);
-@@ -160,6 +162,14 @@ pub(crate) fn options() -> Result<Options, OptionError> {
+     flags.define_flag(
+@@ -164,6 +166,14 @@ pub(crate) fn options() -> Result<Options, OptionError> {
          &mut require_explicit_unstable_features,
      );
  
@@ -427,7 +427,7 @@ index 677a190..9630a1f 100644
      let mut child_args = match flags
          .parse(env::args().collect())
          .map_err(OptionError::FlagError)?
-@@ -257,6 +267,9 @@ pub(crate) fn options() -> Result<Options, OptionError> {
+@@ -263,6 +273,9 @@ pub(crate) fn options() -> Result<Options, OptionError> {
          // handle the working-directory prefix.
          environment_file_block.insert("OUT_DIR".to_owned(), format!("${{pwd}}/{out_dir}"));
      }
