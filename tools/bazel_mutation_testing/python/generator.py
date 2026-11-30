@@ -10,6 +10,7 @@ import libcst
 import libcst.helpers
 import libcst.matchers
 from libcst import metadata
+from mutmut import configuration
 from mutmut.mutation import (
     file_mutation,
     mutators,
@@ -520,6 +521,44 @@ def _file_mutants(path: str, code: str) -> list[mutant.Mutant]:
     return mutants
 
 
+def _set_mutmut_config():
+    """Give mutmut a configuration that disables no mutation types."""
+    # mutmut's visitor reads mutmut's configuration to find the disabled
+    # mutation types. The repository has no mutmut configuration, and mutmut
+    # fails when it cannot guess the source paths, so the tester sets
+    # mutmut's configuration directly. The values are mutmut's defaults.
+    configuration._config = configuration.Config(  # noqa: SLF001  # pyright: ignore[reportPrivateUsage]
+        also_copy=[],
+        only_mutate=[],
+        do_not_mutate=[],
+        do_not_mutate_patterns=[],
+        max_stack_depth=-1,
+        debug=False,
+        source_paths=[],
+        resolved_mutated_source_paths=[],
+        pytest_add_cli_args=[],
+        pytest_add_cli_args_test_selection=[],
+        mutate_only_covered_lines=False,
+        timeout_multiplier=15.0,
+        timeout_constant=1.0,
+        type_check_command=[],
+        use_setproctitle=False,
+        track_dependencies=True,
+        dependency_tracking_depth=-1,
+        cache_invalidation_files=[],
+        cache_invalidation_exclude=[],
+        on_dependency_change="warn",
+        use_git_change_detection=True,
+        process_isolation=configuration.ProcessIsolation.SPAWN,
+        forkserver_warmup=configuration.ForkServerWarmup.COLLECT,
+        max_forkserver_restarts=3,
+        preload_modules_file=None,
+        log_to_file=False,
+        log_file_path="mutants/mutmut-debug.log",
+        disable_mutation_types=[],
+    )
+
+
 def list_mutants(
     paths: Iterable[str],
     *,
@@ -527,6 +566,7 @@ def list_mutants(
     tracked_paths: frozenset[str],
 ) -> list[mutant.Mutant]:
     """Return the mutants of the sources at `paths` that are in `tracked_paths`."""
+    _set_mutmut_config()
     mutants: list[mutant.Mutant] = []
     for path in paths:
         if path in tracked_paths:
