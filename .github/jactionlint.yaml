@@ -1,4 +1,7 @@
 profile: pedantic
+# jactionlint leaves out these shellcheck codes by default.
+shellcheck:
+  reenable: [SC1091, SC2043, SC2050, SC2153, SC2154, SC2157, SC2194]
 generated-files: report
 config-secrets: [LOCKFILE_APP_PRIVATE_KEY]
 config-variables: [LOCKFILE_APP_CLIENT_ID, TS_AUDIENCE, TS_OAUTH_CLIENT_ID]
