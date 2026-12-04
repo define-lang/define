@@ -24,7 +24,7 @@
     // renovate: depName=dprint/dprint-plugin-markdown
     "https://plugins.dprint.dev/markdown-0.29.1.wasm@870a1b5b4754eacefa8503a41e157ef586d4ed9ec008613a61cf74d87970f5da",
     // renovate: depName=dprint/dprint-plugin-oxc
-    "https://plugins.dprint.dev/oxc-0.52.1.wasm@9f07dfc9b7902dbf0703a4b1f47a688c5d64567450df4f604abc4ba4971ab164",
+    "https://plugins.dprint.dev/oxc-0.53.0.wasm@e8cb06df7fbe105d10368585a719b98a37dac3c8becc4660e38a90feba4cfef3",
     // renovate: depName=kachick/dprint-plugin-sh
     "https://plugins.dprint.dev/kachick/sh-0.2.8.wasm@e80bec0316bbbaabc5a421d5167645b75261f9b1019a4868a1b1af6cacf65b4d",
     // renovate: depName=dprint/dprint-plugin-toml
