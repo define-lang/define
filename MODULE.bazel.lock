@@ -939,7 +939,7 @@
     "@@rules_buf+//buf:extensions.bzl%buf": {
       "general": {
         "bzlTransitiveDigest": "2Cwu7VgPp/JS1kp4Eu7098r9Z7kNW4ph1PVVTBSTylk=",
-        "usagesDigest": "V2A7Cp3mn4G2Ek8e2mFqjiRFxSQtPtX1xg4+yIctujA=",
+        "usagesDigest": "rjz569ha/C1aSR2rvWKhn6xrVmXJYCqnNSsQN4mSBig=",
         "recordedInputs": [
           "REPO_MAPPING:rules_buf+,bazel_tools bazel_tools"
         ],
@@ -947,8 +947,8 @@
           "rules_buf_toolchains": {
             "repoRuleId": "@@rules_buf+//buf/internal:toolchain.bzl%buf_download_releases",
             "attributes": {
-              "version": "v1.75.0",
-              "sha256": "b05b543026f48418579c3e37b9c4f9b776b895085e453775ded018a06e631823"
+              "version": "v1.76.0",
+              "sha256": "48e212bf9472f6009a720b23b4d10d9ec08eb10e600cce724431aa91d501984f"
             }
           }
         }
