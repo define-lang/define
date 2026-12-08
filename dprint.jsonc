@@ -26,7 +26,7 @@
     // renovate: depName=dprint/dprint-plugin-oxc
     "https://plugins.dprint.dev/oxc-0.54.0.wasm@9098516a9e4b2fdcdec2d41b4761555fa2cd0713048613a40badeaea3bcba219",
     // renovate: depName=kachick/dprint-plugin-sh
-    "https://plugins.dprint.dev/kachick/sh-0.2.9.wasm@3976c04b7ddcde945de9d9558542a63e454c49fdfc1e122cbe6fd6357e27357c",
+    "https://plugins.dprint.dev/kachick/sh-0.3.0.wasm@18e2a3bb6c69745236ba6561a300336f00616e6930b1b4b7c91e7e5ad2b09315",
     // renovate: depName=dprint/dprint-plugin-toml
     "https://plugins.dprint.dev/toml-0.11.2.wasm@0961f523887238d610fee45f645e5ce081a46d6ffe2538ff89557ca68431229f",
     // renovate: depName=g-plane/pretty_yaml
