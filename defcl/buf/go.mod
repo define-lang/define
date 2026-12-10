@@ -1,6 +1,6 @@
 module github.com/define-lang/define/defcl/buf
 
-go 1.27.4
+go 1.27.5
 
 require (
 	buf.build/go/bufplugin v0.11.1
