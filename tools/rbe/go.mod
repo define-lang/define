@@ -4,9 +4,9 @@ go 1.27.4
 
 require (
 	cloud.google.com/go/longrunning v1.5.0
-	github.com/bazelbuild/remote-apis v0.0.0-20261110225606-e0c0554bfc8a
+	github.com/bazelbuild/remote-apis v0.0.0-20261207155247-78a9395b6530
 	github.com/define-lang/define/tools/processtree v0.0.0-00010101000000-000000000000
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	google.golang.org/genproto/googleapis/bytestream v0.0.0-20261202194610-22e8acf14972
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
 	google.golang.org/grpc v1.85.0
