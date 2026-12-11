@@ -22,7 +22,7 @@
   // after each URL.
   "plugins": [
     // renovate: depName=dprint/dprint-plugin-markdown
-    "https://plugins.dprint.dev/markdown-0.31.0.wasm@8fb9ebcd45fc102a9630e269ee4decfaa464d9b6762ea9e7a07b6936be47b151",
+    "https://plugins.dprint.dev/markdown-0.31.1.wasm@6025e8b44d529ab34bbdaa6763d817920b516106c9ec99ded2b647bf3ff87f53",
     // renovate: depName=dprint/dprint-plugin-oxc
     "https://plugins.dprint.dev/oxc-0.55.0.wasm@25fc2b4fced9644f61bb463626411acb7e2badf4f677ecf01660349b8984ef7d",
     // renovate: depName=kachick/dprint-plugin-sh
