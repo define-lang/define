@@ -2835,456 +2835,456 @@
       }
     },
     "@@rules_py+//py:extensions.bzl%python_interpreters": {
-      "release_index_v2_20261208_https://github.com/astral-sh/python-build-standalone/releases/download_install_only": {
+      "release_index_v2_20261211_https://github.com/astral-sh/python-build-standalone/releases/download_install_only": {
         "3.11/aarch64-apple-darwin/default": {
-          "filename": "cpython-3.11.18+20261208-aarch64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-aarch64-apple-darwin-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "0c43a8db2032961456bce4daf81173ac4fd00d315839a3b71c588528ab7fe702"
+          "sha256": "48080797d7a1e33414cf6f2304012a527b3f342f4ad386e09db4650deec9f5f2"
         },
         "3.11/aarch64-pc-windows-msvc/default": {
-          "filename": "cpython-3.11.18+20261208-aarch64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-aarch64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "5f69045024abe89d47085886528e42540bbcc2bacea22508d2ffe6a6b5c9f16d"
+          "sha256": "1efc6291bb7d7dc0658dc43fcddd4612ecd6e6bd8e8db56c7df1301609995e1c"
         },
         "3.11/aarch64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.11.18+20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-aarch64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "9476ee6b9aaad8d7dc0bf4e35f9b263958f1de39dd7ea813e190a1637b2bf56e"
+          "sha256": "d512bbc51fe09c339a74b9212812f16dc96b9c182599cbe1b9342f1c378778b8"
         },
         "3.11/aarch64-unknown-linux-musl/default": {
-          "filename": "cpython-3.11.18+20261208-aarch64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-aarch64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "ac433937a06d62d34dbe991c0d1ebbb9e6d5c8dd9af1a1143f3905f3f7cfb664"
+          "sha256": "3dbecd978abc78e9eb16bcd72e9b14309757dfdca6fcfd393ccb4cd146991598"
         },
         "3.11/i686-pc-windows-msvc/default": {
-          "filename": "cpython-3.11.18+20261208-i686-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-i686-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "9bb650c90092314595289f371de6cc9ead95e8826c8694132b6ad9097b38020a"
+          "sha256": "c24d08d00ff92be9f6f6fbea5fd120dcae83d85a37356ea1752faa530bd0055d"
         },
         "3.11/x86_64-apple-darwin/default": {
-          "filename": "cpython-3.11.18+20261208-x86_64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-x86_64-apple-darwin-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "5397f4cb8a57e612b8a9180d55e488c531566274976a81ef45032a81def01e2a"
+          "sha256": "b84fdba7b84c9fa79eccfe839374367f5767a13b19633fc6a893841f701baa62"
         },
         "3.11/x86_64-pc-windows-msvc/default": {
-          "filename": "cpython-3.11.18+20261208-x86_64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "9a4d936b6e4a476bb389c05dc4b09bdc5af438dc9324fc0f780a8060d1449141"
+          "sha256": "8b5c2975a210b47741382af0ed9d9308e7bb019600132b9eb6486d261f3fdd13"
         },
         "3.11/x86_64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.11.18+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "f2c1bf67174ec190f50ae110b117669f481775b0dbc0358ce774763adf2b3b37"
+          "sha256": "e038c7241118a5a659c95520bd342a455268e2b4e1c59c0e03ff2dca98177e45"
         },
         "3.11/x86_64-unknown-linux-musl/default": {
-          "filename": "cpython-3.11.18+20261208-x86_64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.11.18+20261211-x86_64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.11.18",
-          "sha256": "2e0e5279a479a7d69b0f94c04e93909226753f321b177b0148c8c953d079a6f8"
+          "sha256": "6af1fe7dc20584835a2a6d81a3fa75af645d4f3b6b0dec0999ec1f18606d78f4"
         },
         "3.12/aarch64-apple-darwin/default": {
-          "filename": "cpython-3.12.16+20261208-aarch64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-aarch64-apple-darwin-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "2489be68bae32f9537f3eea1942f975db9dde5d7b75da35e94adca97657e3c90"
+          "sha256": "d23c2f686408b109ed02e3ad3aa23cbd7dcc2da2cc98b52a7992f1b368a74d97"
         },
         "3.12/aarch64-pc-windows-msvc/default": {
-          "filename": "cpython-3.12.16+20261208-aarch64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-aarch64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "01cd4c6b5a05f78f5ada5b2fde7cf486bbbae1a1d356421e27e12c47f672ea16"
+          "sha256": "4b3ad08eb81c6a92a6f2311f2acaf9c38f00e2c73c87c7985c4a42d6062bfc2c"
         },
         "3.12/aarch64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.12.16+20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-aarch64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "6726c9862595a65f3747d0fee00c94a4be6c2279a594cd164805bca3b8d25dea"
+          "sha256": "8a128b065cf47c8bc1a1d2174b590e5a0243f0d9fb70387b006d78129f4934a1"
         },
         "3.12/aarch64-unknown-linux-musl/default": {
-          "filename": "cpython-3.12.16+20261208-aarch64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-aarch64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "a9243b1b60a03d6f9b78b1bb9a4c33599694c9430fc7b4c981b66677020d07df"
+          "sha256": "6587142013707bdb5b4096543860e3d70006c9dc6c11eb88396ab89784118838"
         },
         "3.12/i686-pc-windows-msvc/default": {
-          "filename": "cpython-3.12.16+20261208-i686-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-i686-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "d8bbc5e01f67e9fb0fa966b33fd5b7ab37e1c46d147010c8f8274e7e892e1857"
+          "sha256": "8bac51ff79edc1a372c949a2cdedfa9cc936573c373c0abc59bb67b6232da373"
         },
         "3.12/x86_64-apple-darwin/default": {
-          "filename": "cpython-3.12.16+20261208-x86_64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-x86_64-apple-darwin-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "dcac14758f65167cd67741ac7e1ee0b4b280970fed327a4ee79f66e372ff90c0"
+          "sha256": "d642d077d284f2cb95c9ddef23f186257f3383ea6a8d249c54cb4129f6f0a88e"
         },
         "3.12/x86_64-pc-windows-msvc/default": {
-          "filename": "cpython-3.12.16+20261208-x86_64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "a5cba4b190026e24b39c7c86393158f3efb13650ae082620470fdc8cdab7bd74"
+          "sha256": "f9dad5bbd14035202bf9598e2032ac15d3036b6ab3e1acaaa13d3f9986168b82"
         },
         "3.12/x86_64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.12.16+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "806a07aa04d11dc3d630be26c1b17b282a87b306044dd5c21adaea0a43f05998"
+          "sha256": "cd959f38722c05b785b263c2514ef9fae32ee0f216de415986e673d6af73dda7"
         },
         "3.12/x86_64-unknown-linux-musl/default": {
-          "filename": "cpython-3.12.16+20261208-x86_64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.12.16+20261211-x86_64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.12.16",
-          "sha256": "bd8ce29ff12ba9bf2adf945cc12b3e8d9372060b3d8012d69690f72ad5882ce5"
+          "sha256": "6ed06a1ece893533f0481dfbce894b35438f4576b2dc3dd30f6e229d93d0de3d"
         },
         "3.13/aarch64-apple-darwin/default": {
-          "filename": "cpython-3.13.18+20261208-aarch64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-aarch64-apple-darwin-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "fedfd1f2c307105634469cb1985812d54a23341b9a12d363f8877174b0e8cd92"
+          "sha256": "137a78fae17e63f1e099bb4efb721bcdd71325ad56bb2d548611a641e794f26f"
         },
         "3.13/aarch64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "c90ffc19462d660e1c32003f2f3e47df14035fa17c1dddb1d8fc6a44f9fa3928"
+          "sha256": "bafecbaea07da5502124f5fa6138ee9d1e3c3f1bf0ef3db85a5b81404507c55c"
         },
         "3.13/aarch64-pc-windows-msvc/default": {
-          "filename": "cpython-3.13.18+20261208-aarch64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-aarch64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "523274b7e55824140d2f30f6ce098289b054dbe297da3c4150a0031eb40a6770"
+          "sha256": "a489701a8a51e443cff2c6251f2d56c12b443703d80c132ac340bc284b28bb72"
         },
         "3.13/aarch64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "c10e529e847a26b17567a04120bc90aebc4b64c70813225d02d4e5074aeaff52"
+          "sha256": "d8b4731f745735f7fe9210ae541984731d0cd87410db8200ab5a6e57a748a91d"
         },
         "3.13/aarch64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.13.18+20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-aarch64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "b11552277e2438aacaf51c7f74da718e58a4cac9164d468aa18977b2bc270182"
+          "sha256": "59aac76a6fee75a5f3cfc02176f345cd1b92c2efface53d172c44844cb698d7a"
         },
         "3.13/aarch64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "57b6d4f42bcef4cd6f2aaa364537e8c39d32d555745441765cdaaf7935db7e77"
+          "sha256": "b09a8c63aac5c727baced756116ec7fccc0bc7d0f9088ddb10c99f790e8c1cad"
         },
         "3.13/aarch64-unknown-linux-musl/default": {
-          "filename": "cpython-3.13.18+20261208-aarch64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-aarch64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "ba99195120875bbfa1f37a1bf262e2ea9df4582418c3698fbbbf9e3fd41eecab"
+          "sha256": "e19e6a80d4e7c53465998148874b95bf93aab84bbf68d24b4353ff89e83d034d"
         },
         "3.13/aarch64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "9a894a400893f4ca01bb0ebf3f694f075a0586204fb5a163d44ef14c8c72ffac"
+          "sha256": "9c63d7a19f228ff7608b45bd26472fd166f84f5168f20d93864b0486ca11a324"
         },
         "3.13/i686-pc-windows-msvc/default": {
-          "filename": "cpython-3.13.18+20261208-i686-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-i686-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "991edb4abcda903368483e7ed2708d0d015a0aa36053649ae24a06525dbd851e"
+          "sha256": "57090757037adf1dc3bb937cad3a55cedea4531629b962360b3957c0e1b9b05d"
         },
         "3.13/i686-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "82345c0ace185cb186f332f1396e591a2188b5b6ef1157703b874601523dce7d"
+          "sha256": "77cd99ac5d7fdf155f0ae813ba91e7be472726aea7684f5e3a4e3e5352e33e41"
         },
         "3.13/x86_64-apple-darwin/default": {
-          "filename": "cpython-3.13.18+20261208-x86_64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-x86_64-apple-darwin-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "d9d4fddea493d03df960400330dd1df8525b0e6c951ad2adf1b3e9dcaeb63bf7"
+          "sha256": "12948b9d71fc1e7818bb5087dd17a0a04fd8e293eab2d9a6603ad97c557c1430"
         },
         "3.13/x86_64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "1e26e6a866b909a6f21ab997cf1c2b927b7c09fd4da1a2c26401ca0b6cb522ed"
+          "sha256": "edf6877d0464772c11294f4b57b9a3dad4ae83472f9358ae32f0ff1d2d220fc7"
         },
         "3.13/x86_64-pc-windows-msvc/default": {
-          "filename": "cpython-3.13.18+20261208-x86_64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "89d16cf58d195a2f50b50843467c2682952f1e532a6d3ce3bba41c121a59f97d"
+          "sha256": "b2beeb6595d743546592a04c476f80b0f840073c04f281993b07499f7c80fa9e"
         },
         "3.13/x86_64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "51f2750de93989fd0461d47d4e613023196ce45a0fc45e3e25faf884b774b836"
+          "sha256": "b9028a7dcfa0a2e0b11c0ada5a4448f405d4e3c074dd4e25bdc8591823235df9"
         },
         "3.13/x86_64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.13.18+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "6e24eee2abe08fd5947b9ca12511eafdfc4bf26a78567e085c2e08cfd039d685"
+          "sha256": "edb354775570823a7f1e9beb417e53fa74463e194540178808eb6392bce02277"
         },
         "3.13/x86_64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "1ed7de7d40a42eea448e0a36c4d35c252c759aacf802393c010788410b557669"
+          "sha256": "0e637fda0b3e74973ede05a3f5760463d81ff410034d6ae0cd11a87e95494572"
         },
         "3.13/x86_64-unknown-linux-musl/default": {
-          "filename": "cpython-3.13.18+20261208-x86_64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.13.18+20261211-x86_64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.13.18",
-          "sha256": "40e922686d6661e6ee36335b37d862939b5e72a023f7f9034d6c532a5252fc73"
+          "sha256": "c718504d795e0f23115ae15f98af3c8867e7b326c392e7818d9c86a18bd923e2"
         },
         "3.13/x86_64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.13.18+20261208-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.13.18+20261211-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.13.18",
-          "sha256": "636ac0a520b0389ce3fd1677b91dcd9b85edbb869833b4455fe4294bbfc58c32"
+          "sha256": "1337e53ab1002fc574e1cbf37fcd29cb6345314601d4cab0e5a9eff0aceab81f"
         },
         "3.14/aarch64-apple-darwin/default": {
-          "filename": "cpython-3.14.11+20261208-aarch64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-aarch64-apple-darwin-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "0833946de9b63740c246914fefeb32c2b9a1e990fee1d14ebb32bc2434b6d45c"
+          "sha256": "a1dc7f402ad6c4939b080bf2d63ba9cd2b1a47d33d21402cec1f97c58a5d89f6"
         },
         "3.14/aarch64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "8c34803155db49dd204b856cc5914ffe79dae7c792e9894dca1635b871600527"
+          "sha256": "28600ecdb6715794035c9e102b369bb11dc3119fc86f8b9bdd41d9d36d73c205"
         },
         "3.14/aarch64-pc-windows-msvc/default": {
-          "filename": "cpython-3.14.11+20261208-aarch64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-aarch64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "30087b68678fa9cbfcced44d4f99792ae1bd2afe21d8d4159bb59b74cbd79662"
+          "sha256": "ca97f606df150dedfc764afa338b9fef856d8e8e7a129c437a11e299f2f26305"
         },
         "3.14/aarch64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "025e11ca5ef0706f5cd64f8e2068bc45e1510762e6ded8389293252e87d87d7d"
+          "sha256": "014f9f9d08c3c3508387c1bf47a412609dedc2f1765c2cbbdc6ab81c895fdd9c"
         },
         "3.14/aarch64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.14.11+20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-aarch64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "93cecc99506d9eea155aa4aa9e960209d5e68166ee5b39a128a4739514b5c7a1"
+          "sha256": "5416bb5c6e1cb853ef869b20773c46a42ae5b89c32b3d5290b2b897d908311b1"
         },
         "3.14/aarch64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "bc584801290bcef2482a9ce2f04f0b6b8493ff4179ca9893ec85e662ae1cc2e4"
+          "sha256": "7325aeb383da7518fc4b7865593dc40a06e1d53cd6422910f57d47bfc12e094c"
         },
         "3.14/aarch64-unknown-linux-musl/default": {
-          "filename": "cpython-3.14.11+20261208-aarch64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-aarch64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "e5f36844955a9f86e4af796e24945d4536f2e0f65f86cfc1e9e49375647ee04e"
+          "sha256": "fb1d45cfb5511abfe62ba2ea3f9888bb35950d2b6bee9f257630b6282fa0ca73"
         },
         "3.14/aarch64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "9528d186c43fd9817ccb549646b96fe698c1d47f191820849ef79e0c2c3bfa78"
+          "sha256": "ddd7dba10616d024887dee1999aaaf88d73b453abe2067ad97f9be370b773e7e"
         },
         "3.14/i686-pc-windows-msvc/default": {
-          "filename": "cpython-3.14.11+20261208-i686-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-i686-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "eeda6852f0939b8215d37b5478273c72f4d15b95229403b1d3485d93e1a06ed0"
+          "sha256": "500e801d19f77f359bc494d350ea5d4905b6f628cbd06773fe353b910e0f4bd7"
         },
         "3.14/i686-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "ddc30d0c621dbdf320ad61eda8854550cd70e2fc52ff2861c0eee2cb106950de"
+          "sha256": "902ef7e86148d0411253ecaf839fe9a22b005fc8622a3d77db9ee941ce5fca37"
         },
         "3.14/x86_64-apple-darwin/default": {
-          "filename": "cpython-3.14.11+20261208-x86_64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-x86_64-apple-darwin-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "d9f7f03fe88927dea375902fe779130140fefe5d4dcdf65cdc7875cc1268f0ac"
+          "sha256": "067abf4b71995b7f00f86039caffad7e6cdf7589ab30d70a08aecde139b218bd"
         },
         "3.14/x86_64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "7c7ec054189b37bfbb7524eb4147626086dbbac172a62851e7da1e02583040bf"
+          "sha256": "a2a84eef65d0051aa3459209aca6ec8b2fc2ca9cba6f017332cd9494730094b5"
         },
         "3.14/x86_64-pc-windows-msvc/default": {
-          "filename": "cpython-3.14.11+20261208-x86_64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "4e132ba11ce0c74f79a6863a4d865c79ef17a4a8b5379b1732869af916b5ce49"
+          "sha256": "521fdd74ef79bf764ac0c58ab1873bfb1953b9605e6c4f6f4253122970876dfa"
         },
         "3.14/x86_64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "12370f3276ea88dfbe2005015a97fcdbbf2f2abc46125463b355559ec9909e27"
+          "sha256": "9a88a8a1d9bc8467c038b09215dc95ab09a8d5c6a1c5ebb8a8f17d37d27293be"
         },
         "3.14/x86_64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.14.11+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "042d35ca441d37afc253fd45f4fd73304b76f37f7d94029d6d40811ba0fee144"
+          "sha256": "f6950575f0de7fd0ef59a93842fbaa104d1261b72c5264e03ca36bd5ffb08b09"
         },
         "3.14/x86_64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "f56203f20436d60130874759b0f83b00281469571fbffa9e97be86e5705b37dc"
+          "sha256": "6b274a07b2a6fc7c2375e02fe255e330158a4dc76034bfb351e5c360762307aa"
         },
         "3.14/x86_64-unknown-linux-musl/default": {
-          "filename": "cpython-3.14.11+20261208-x86_64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.14.11+20261211-x86_64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.14.11",
-          "sha256": "3fd0d36517f30805872ebce0ebe87e38b56e3d62db046b63f8d94bf211705ec9"
+          "sha256": "b9716cedd3f4ccd8c27267a9d4942dfa16286e088ec9424d6fb896c64fb304a7"
         },
         "3.14/x86_64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.14.11+20261208-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.14.11+20261211-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.14.11",
-          "sha256": "7616d2275f3a3e952133e4ec95ec64fa0c00860ac78e5f801c9555094ac93bbe"
+          "sha256": "ba93a968ca0766cb6837172a9a830b066b4932299e7c28c14d901a869ad9ea88"
         },
         "3.15/aarch64-apple-darwin/default": {
-          "filename": "cpython-3.15.3+20261208-aarch64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-aarch64-apple-darwin-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "2e5873741d304c5fabb56083789af1888fd2a8320cc231ab4dbeb7a131b74253"
+          "sha256": "6481800a99099ac2ec9fb995eb5ac4e44fd978d810219dfcce38a44e1cf20927"
         },
         "3.15/aarch64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "e0f3c0dc3c53aebeb6287c8e3b0b520806c4523c3e0077cb6dbd76a5657ce4fa"
+          "sha256": "ea11226d985700e4aab49492023fc904fb98a745e6415e7676f90c3a5880d4e1"
         },
         "3.15/aarch64-pc-windows-msvc/default": {
-          "filename": "cpython-3.15.3+20261208-aarch64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-aarch64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "8471e2128f7bab8986a313f55e18f443f3029772dfa7f46aa9cd39c7ad924ad1"
+          "sha256": "7f85009dc27c2520152cfbf876c476b56f8d0bce34700cbe05863d451b968ff9"
         },
         "3.15/aarch64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "4283ebd36ff93d6999570ef275eb1cf1f43e06352b4dd17898f2b1c1d5ce09fc"
+          "sha256": "7ba58deab4ae0b8b782d47aa5bfc4a26c1d41584e9be691e431bb1fdb6d6aa01"
         },
         "3.15/aarch64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.15.3+20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-aarch64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "c35f99d7b67efd4d1c76d610f0d72752bcd42d6f00bf59d141b3118e0dc270f7"
+          "sha256": "786cb313810cb278545221609c69a71f199291d39e3ffa34101d6d739fb9ac31"
         },
         "3.15/aarch64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "8275fca7422658bc2f49212948325b862a632913230a6221f1ffa62a54d72e60"
+          "sha256": "b1b8e6fb6abff151010fe02e8270e59c78f07d444456fe7065082bb7da30fe3d"
         },
         "3.15/aarch64-unknown-linux-musl/default": {
-          "filename": "cpython-3.15.3+20261208-aarch64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-aarch64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "b30180884c1f98f7380531f8470132f51d399fbd34a592d868a1c3596a20306e"
+          "sha256": "5217309a77ec823854498a7946547d7c0a056d997af908c0ce17a72c8572e8ff"
         },
         "3.15/aarch64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "ae27d370777a16ab9e00d3c0974583966a9e04ada926c45f3e4af780a51ef350"
+          "sha256": "6bad4328e58eeafcc47e9806dcb38d51cd9a5b370a5251df15a8184190664d64"
         },
         "3.15/i686-pc-windows-msvc/default": {
-          "filename": "cpython-3.15.3+20261208-i686-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-i686-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "76e411aa53888080183c2a977184fa134d243914433977f0b431c4eef1d04132"
+          "sha256": "ff8fb24a1ceb6a59e0068e2ab094908c7c38ce90510aca02d4d8a334115f4b46"
         },
         "3.15/i686-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "a17ecb1da8a0642841cf546e1d21fddbae4fb7f5e7375faaa1cfed6e403e7fcb"
+          "sha256": "93b7fa182c2f0187603f584ff09d49c5a41a56291adccc837593d7047eb768c1"
         },
         "3.15/x86_64-apple-darwin/default": {
-          "filename": "cpython-3.15.3+20261208-x86_64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-x86_64-apple-darwin-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "87cf3f994b41ba560481de1d1adc3be29d6787ba72ef72ed3728c8482836e7f4"
+          "sha256": "8605476470d3fedd34330aa4f4180aed2a4202357148b50feb7827382e574c1f"
         },
         "3.15/x86_64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "c88264143d39946b2061983977d619a6c6ecc87462a7b64ec30ded0ea002bab6"
+          "sha256": "d47f6c04e2e8b946d0908f2cf8ce5d17f32a94aa70a1aabbb4437bd49c09dbd6"
         },
         "3.15/x86_64-pc-windows-msvc/default": {
-          "filename": "cpython-3.15.3+20261208-x86_64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "e8f5df071e63c46e336dc5f839348b3e8c59c2f1b995574d197660b18d85849b"
+          "sha256": "4566af6eac19d795c01edaec471969b99bf765ea7a25c15927c859ea62d9ee04"
         },
         "3.15/x86_64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "859314507be1e6d6ce0a21eafde991fac61a6fd7aefc1c3501d95b96eafad004"
+          "sha256": "13c65b1c83468867ef1302d79921d6a5c2924950ea61c28aabec1478d2a886f9"
         },
         "3.15/x86_64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.15.3+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "aa9a9d591b566a524547a894752c152762b2d91dc02a3e0096a5d1fd9efa69d6"
+          "sha256": "26f40486b03841eb86fe056e5e8d264b6f54d9ce7f6159dd50f81e37b5a7684d"
         },
         "3.15/x86_64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "d987e9f44c5c5940702e6578a82f9466f8b1fb4437587979a28366c7b81a6503"
+          "sha256": "6e498c0defb54df428a088a2e85b59f6003c0eb1eb2e8ffbc1926c991471b8f2"
         },
         "3.15/x86_64-unknown-linux-musl/default": {
-          "filename": "cpython-3.15.3+20261208-x86_64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.15.3+20261211-x86_64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.15.3",
-          "sha256": "756afaffacca4353c5ed08b40334aadc0ac6b90c2d1a2dabd9c2c27cdb84e795"
+          "sha256": "7b94880054f0782e43cfa894706abc096d52657900e958c58687dd5539c4ce1d"
         },
         "3.15/x86_64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.15.3+20261208-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.15.3+20261211-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.15.3",
-          "sha256": "411221bd0a2d9039fe2e7d92f50e16ec5a44d1c35775b6706ce98485267f5af0"
+          "sha256": "dd08ebf580b0346908d27569c152c967485ad74291c4ede355f082883c568703"
         },
         "3.16/aarch64-apple-darwin/default": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-apple-darwin-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "4dc5f009fdbdd1c8d25426e0b3bf947ea793bfdc795e978cd10975d2499c200d"
+          "sha256": "877f0a03ff019ac8a741f1b8e745519238217e78743b768c624ddb6f541784e0"
         },
         "3.16/aarch64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "601523f5ba8e7e3f21e0665dae4e691112e7c51f3379c44e28c58bef6926aa4c"
+          "sha256": "8222abb4d79c352bbfc2cc848ac0dd5a6150039c2af9f5af3da600066bdbc7fd"
         },
         "3.16/aarch64-pc-windows-msvc/default": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "b2acc2fa325883b546b558ef070cb8b02d32dc24a3f6743aed29a2c6eee5ed94"
+          "sha256": "e1fa8a9f1f034a5f572fe4597cc1ca28be786e5dcac2267a5c4be4f5d23bac61"
         },
         "3.16/aarch64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "859c1fa8eb3eaab1254632ef9f538517bb67cd83c713b383ceb1aa44d80fe4f1"
+          "sha256": "a0d91716dfd9d33217e7e6dda9adcd35071c341c924d4c6ac6b3b3b7509eb67c"
         },
         "3.16/aarch64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "5a6d7ac51a5f9131756d7ed0f8ab3970b3482efeb902e8dab473eca49ba20611"
+          "sha256": "46c719176d545f34c5713fac43e97c19054c808bace7cbdd6cf03b039397f96d"
         },
         "3.16/aarch64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "50605cc93185f5bde7c79d3cf488e5363318e618deda45b8e06a27af90cad823"
+          "sha256": "f139969f1172dda009eb5bbb39bf693b90a5c2ba393dc8b36a1e74b5415647e9"
         },
         "3.16/aarch64-unknown-linux-musl/default": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "b38f57b02b65fc2ff8a26285a8ccd8bfa7d0780ba1428ae5401df18030a1ae48"
+          "sha256": "d85b05c91424feaecba003bd67ab7f93cb976a0b082c1797342c4d7373e7ab62"
         },
         "3.16/aarch64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-aarch64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "03873f89be0db9a86a4945c504644979bb8493ea29f2ba900147f2e9fad3edd1"
+          "sha256": "4fcec142d6aa90be9a19d4ce70abb870f33967584841a585dd31a9b994b1af79"
         },
         "3.16/i686-pc-windows-msvc/default": {
-          "filename": "cpython-3.16.0a2+20261208-i686-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-i686-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "58234aa9572e56f10b2b2d2b76a1650795d7560105beb8fff004eaeb1cf228a7"
+          "sha256": "f3cc037a5592bbb012969da7c1e61fba86e8be9fece65f30f6f8434143c3239b"
         },
         "3.16/i686-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-i686-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "9a0e440760bd37b04f49a7ee0d46be1dc172b6ac3e4f65eb9da8570cc48563b1"
+          "sha256": "f48bf1640fd19f1081459d8faf9fe7f9c2780fcecbf72dc94397c24930d8cfba"
         },
         "3.16/x86_64-apple-darwin/default": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-apple-darwin-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-apple-darwin-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "e6f0a760e37f99d3a160e0fc1d2d89f2835c42146550b76588e45dd73930d98c"
+          "sha256": "f6bc3481f63f3909b078befedd7c28191e633aa8203828ab26252b5b23430a2d"
         },
         "3.16/x86_64-apple-darwin/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-apple-darwin-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "fbba61c09f92e4c8e3f7111de2d81ea4712157cabeb265204668dc6f21aae18c"
+          "sha256": "d1c82160d9799fee10d8f0d2ad28e3ac28493edcfb55ac6af09c51d2b46c88f1"
         },
         "3.16/x86_64-pc-windows-msvc/default": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-pc-windows-msvc-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "29cda319247247d5ffc302df7b59719121a06408a58f8f5c9e384e2378d654ea"
+          "sha256": "9fda5abd821432afc9dca850599d6bfe016df44a30438162a8a77431db1f00f8"
         },
         "3.16/x86_64-pc-windows-msvc/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-pc-windows-msvc-freethreaded+pgo-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "0738e1415a7c0b61fc8c6f2ccd98d401b2e17dfcfdb38e924c110239094b8abe"
+          "sha256": "1974486871619d9b6d88d294fe717f883aeec8bf5fa6f7d68d78c2fde9cf2c76"
         },
         "3.16/x86_64-unknown-linux-gnu/default": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "cf34eaea394ba2ded935f62ad77a435f7424d4d29a4aa157296193b7d9a93692"
+          "sha256": "f4e01ea633dbaf837fe55c8b025be61af7be8298dcefd221b1a8948c0cc9c5ea"
         },
         "3.16/x86_64-unknown-linux-gnu/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-unknown-linux-gnu-freethreaded+pgo+lto-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "8e6ac3924021553fd86477677d9a57c1aed36ab6fe78e1f3adb26b67db6992d1"
+          "sha256": "7ddd9da2e2cf0af3eba28d4ff97766008154bd49349c799411a3811d2b69215c"
         },
         "3.16/x86_64-unknown-linux-musl/default": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-unknown-linux-musl-install_only.tar.gz",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-unknown-linux-musl-install_only.tar.gz",
           "full_version": "3.16.0a2",
-          "sha256": "91fea833d989d9ab805530286c22eddb15ba77cc46eb7e46f66181f4bc8f9cde"
+          "sha256": "981b36ec79afd6872f6049f35f29926a282f3417fdc9d551e06fb7e877ece439"
         },
         "3.16/x86_64-unknown-linux-musl/freethreaded": {
-          "filename": "cpython-3.16.0a2+20261208-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
+          "filename": "cpython-3.16.0a2+20261211-x86_64-unknown-linux-musl-freethreaded+lto-full.tar.zst",
           "full_version": "3.16.0a2",
-          "sha256": "c56bb79a00b197aff99e0fc39dd5b6f7a1edaaa8ca56febaffaaf9c69e2d2414"
+          "sha256": "d2053fa0f9e5900ce95830a9410cfcf1c756d08e6ac5dcb6deea223010bbe367"
         }
       }
     },
