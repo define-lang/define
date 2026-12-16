@@ -260,7 +260,7 @@ pub fn local_name_content(source: &[u8]) -> LocalNameContent {
     let Some(&chunk) = source.first_chunk::<WIDTH>() else {
         return short_local_name_content(source);
     };
-    let vector = u8x32::new(chunk);
+    let vector = u8x32::from_array(chunk);
     let ends = name_content_ends(vector);
     if ends == 0 {
         return long_local_name_content(source);
@@ -306,7 +306,7 @@ fn long_local_name_content(source: &[u8]) -> LocalNameContent {
     let mut unprintable = 0;
     let mut breaks = 0;
     for (index, &chunk) in chunks.iter().enumerate() {
-        let vector = u8x32::new(chunk);
+        let vector = u8x32::from_array(chunk);
         let ends = name_content_ends(vector);
         if ends != 0 {
             let within = low_bits_before(ends);
@@ -328,7 +328,7 @@ fn long_local_name_content(source: &[u8]) -> LocalNameContent {
     let Some(&last_chunk) = source.last_chunk::<WIDTH>() else {
         unreachable!("long local name content is at least 32 bytes long");
     };
-    let vector = u8x32::new(last_chunk);
+    let vector = u8x32::from_array(last_chunk);
     let shift = WIDTH - remainder.len();
     let ends = name_content_ends(vector) >> shift;
     let remainder_length = if ends == 0 {
@@ -393,7 +393,7 @@ fn scan_name_content<Scanned: ScannedNameContent>(source: &[u8]) -> Scanned {
     let Some(&chunk) = source.first_chunk::<WIDTH>() else {
         return short_name_content(source);
     };
-    let vector = u8x32::new(chunk);
+    let vector = u8x32::from_array(chunk);
     let masks = NameContentMasks::of(vector);
     if masks.ends == 0 {
         return long_name_content(source);
@@ -560,7 +560,7 @@ fn long_name_content<Scanned: ScannedNameContent>(source: &[u8]) -> Scanned {
             let (masks, length) = last_vector_masks(source, remainder.len());
             return undecided.finish(source, bytes, masks, length);
         };
-        let masks = NameContentMasks::of(u8x32::new(chunk));
+        let masks = NameContentMasks::of(u8x32::from_array(chunk));
         if masks.ends != 0 {
             return undecided.finish(source, bytes, masks, masks.ends.trailing_zeros() as usize);
         }
@@ -571,7 +571,7 @@ fn long_name_content<Scanned: ScannedNameContent>(source: &[u8]) -> Scanned {
         bytes.add(masks, WIDTH);
     };
     for &chunk in chunks {
-        let masks = NameContentMasks::of(u8x32::new(chunk));
+        let masks = NameContentMasks::of(u8x32::from_array(chunk));
         if masks.ends != 0 {
             return decided.finish(source, bytes, masks, masks.ends.trailing_zeros() as usize);
         }
@@ -594,7 +594,7 @@ fn last_vector_masks(source: &[u8], remainder: usize) -> (NameContentMasks, usiz
     let Some(&last_chunk) = source.last_chunk::<WIDTH>() else {
         unreachable!("long name content is at least 32 bytes long");
     };
-    let mut masks = NameContentMasks::of(u8x32::new(last_chunk)).last(remainder);
+    let mut masks = NameContentMasks::of(u8x32::from_array(last_chunk)).last(remainder);
     masks.ends |= !low_bits(remainder);
     (masks, masks.ends.trailing_zeros() as usize)
 }
@@ -863,7 +863,7 @@ pub fn line_end(source: &[u8]) -> LineEnd {
     let Some(&chunk) = source.first_chunk::<WIDTH>() else {
         return short_line_end(source);
     };
-    line_end_in_vector(source, u8x32::new(chunk), WIDTH)
+    line_end_in_vector(source, u8x32::from_array(chunk), WIDTH)
 }
 
 // A copy into a zeroed array happens only in the last 32 bytes of the source.
@@ -939,7 +939,7 @@ fn line_end_in_vector(source: &[u8], vector: u8x32, length: usize) -> LineEnd {
 fn line_end_after_space_vectors(source: &[u8]) -> LineEnd {
     let mut offset = WIDTH;
     while let Some(&chunk) = source[offset..].first_chunk::<WIDTH>()
-        && byte_mask(u8x32::new(chunk), SPACE) == u32::MAX
+        && byte_mask(u8x32::from_array(chunk), SPACE) == u32::MAX
     {
         offset += WIDTH;
     }
