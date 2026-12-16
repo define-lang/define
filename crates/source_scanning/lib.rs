@@ -43,7 +43,7 @@ pub fn quoted_content(source: &[u8]) -> QuotedContent {
     let Some(&chunk) = source.first_chunk::<WIDTH>() else {
         return short_quoted_content(source);
     };
-    let vector = u8x32::new(chunk);
+    let vector = u8x32::from_array(chunk);
     let stops = quoted_content_stops(vector);
     if stops == 0 {
         return long_quoted_content(source);
@@ -94,7 +94,7 @@ fn long_quoted_content(source: &[u8]) -> QuotedContent {
     let (chunks, remainder) = source.as_chunks::<WIDTH>();
     let mut unprintable = 0;
     for (index, &chunk) in chunks.iter().enumerate() {
-        let vector = u8x32::new(chunk);
+        let vector = u8x32::from_array(chunk);
         let stops = quoted_content_stops(vector);
         if stops != 0 {
             let length = index * WIDTH + stops.trailing_zeros() as usize;
@@ -111,7 +111,7 @@ fn long_quoted_content(source: &[u8]) -> QuotedContent {
     let Some(&last_chunk) = source.last_chunk::<WIDTH>() else {
         unreachable!("long quoted content is at least 32 bytes long");
     };
-    let vector = u8x32::new(last_chunk);
+    let vector = u8x32::from_array(last_chunk);
     let shift = WIDTH - remainder.len();
     let stops = quoted_content_stops(vector) >> shift;
     let remainder_length = if stops == 0 {
@@ -171,7 +171,7 @@ pub fn rest_of_line(source: &[u8]) -> RestOfLine {
     let Some(&chunk) = source.first_chunk::<WIDTH>() else {
         return short_rest_of_line(source);
     };
-    let vector = u8x32::new(chunk);
+    let vector = u8x32::from_array(chunk);
     let line_feeds = byte_mask(vector, LINE_FEED);
     if line_feeds == 0 {
         return long_rest_of_line(source);
@@ -208,7 +208,7 @@ fn long_rest_of_line(source: &[u8]) -> RestOfLine {
     let (chunks, remainder) = source.as_chunks::<WIDTH>();
     let mut unprintable = 0;
     for (index, &chunk) in chunks.iter().enumerate() {
-        let vector = u8x32::new(chunk);
+        let vector = u8x32::from_array(chunk);
         let line_feeds = byte_mask(vector, LINE_FEED);
         if line_feeds != 0 {
             unprintable |= unprintable_mask(vector) & low_bits_before(line_feeds);
@@ -230,7 +230,7 @@ fn long_rest_of_line(source: &[u8]) -> RestOfLine {
     let Some(&last_chunk) = source.last_chunk::<WIDTH>() else {
         unreachable!("long rest of line is at least 32 bytes long");
     };
-    let vector = u8x32::new(last_chunk);
+    let vector = u8x32::from_array(last_chunk);
     let shift = WIDTH - remainder.len();
     let line_feeds = byte_mask(vector, LINE_FEED) >> shift;
     let length = if line_feeds == 0 {
@@ -280,14 +280,15 @@ pub fn character_count(text: &[u8]) -> usize {
     let (chunks, remainder) = text.as_chunks::<WIDTH>();
     let mut continuation_bytes = 0;
     for &chunk in chunks {
-        continuation_bytes += continuation_byte_mask(u8x32::new(chunk)).count_ones() as usize;
+        continuation_bytes +=
+            continuation_byte_mask(u8x32::from_array(chunk)).count_ones() as usize;
     }
     if !remainder.is_empty() {
         continuation_bytes += match text.last_chunk::<WIDTH>() {
             // Loading the last 32 bytes of the text, which overlap bytes
             // already counted, is much faster than copying the remainder
             // into a zeroed array.
-            Some(&last_chunk) => (continuation_byte_mask(u8x32::new(last_chunk))
+            Some(&last_chunk) => (continuation_byte_mask(u8x32::from_array(last_chunk))
                 >> (WIDTH - remainder.len()))
             .count_ones() as usize,
             // For text shorter than one vector, a byte loop is faster than
@@ -324,7 +325,7 @@ pub fn byte_mask(vector: u8x32, byte: u8) -> u32 {
 pub fn zero_padded(bytes: &[u8]) -> u8x32 {
     let mut chunk = [0; WIDTH];
     chunk[..bytes.len()].copy_from_slice(bytes);
-    u8x32::new(chunk)
+    u8x32::from_array(chunk)
 }
 
 /// Returns a mask of the lowest `count` bits, where `count` is at most 32.
@@ -767,7 +768,7 @@ mod tests {
         bytes[4] = b'z' + 1;
         bytes[5] = 254;
         bytes[6] = 255;
-        let vector = u8x32::new(bytes);
+        let vector = u8x32::from_array(bytes);
         verify_that!(in_range_mask(vector, b'a', b'z'), eq(0b1100))?;
         verify_that!(in_range_mask(vector, 0, 254), eq(!(1u32 << 6)))
     }
