@@ -215,5 +215,5 @@ def pyright_test(name, deps = [], srcs = [], **kwargs):
         ],
         env = env,
         tags = tags,
-        **kwargs
+        **kwargs,
     )

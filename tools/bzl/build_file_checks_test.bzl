@@ -429,5 +429,5 @@ def build_file_checks_test_suite(name):
                 _rust_binaries_must_use_the_binary_rustc_flags_test,
                 _genrules_are_refused_test,
             ]
-        ]
+        ],
     )

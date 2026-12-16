@@ -16,5 +16,5 @@ def validate_proposals_test(name, proposals, **kwargs):
         args = ["$(rlocationpaths %s)" % proposals],
         data = [proposals],
         deps = ["//tools:validate_proposals"],
-        **kwargs
+        **kwargs,
     )

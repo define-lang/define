@@ -58,5 +58,5 @@ def py_test(name, **kwargs):
         data = data,
         deps = deps,
         env = env,
-        **kwargs
+        **kwargs,
     )
