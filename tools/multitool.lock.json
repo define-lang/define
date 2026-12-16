@@ -4,49 +4,49 @@
     "binaries": [
       {
         "kind": "archive",
-        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-unknown-linux-gnu.zip",
+        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-unknown-linux-gnu.zip",
         "file": "ast-grep",
-        "sha256": "5b44fd68e78744934b359b07badce347d4197ed50b341d50f1f99d056ecedb08",
+        "sha256": "f69f77886e2facaf1ef953566f2dc50cbdc8a6ee0f491d77bbb213443fc7113b",
         "os": "linux",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-unknown-linux-gnu.zip",
+        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-unknown-linux-gnu.zip",
         "file": "ast-grep",
-        "sha256": "22803eb0c5bf83164fb7fd76d4721d355ecf0c8466ef47342c1ec7d80897ca47",
+        "sha256": "d45e3e09868fe7feda84a8d3ea507529c651b5a251e4a39b628a4030180b02e1",
         "os": "linux",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-apple-darwin.zip",
+        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-apple-darwin.zip",
         "file": "ast-grep",
-        "sha256": "7954eab1e2803d1485f263377be7f359db6d3915312b5d773cd575eb009330b1",
+        "sha256": "84f40ecf1732d4c3adf62a1a5e4b4d02f825f05cf82acdfcd71a85e7100fea2c",
         "os": "macos",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-apple-darwin.zip",
+        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-apple-darwin.zip",
         "file": "ast-grep",
-        "sha256": "af04ed50179e51316a0139b8bb39502a3841d6c8e9fd9a4bac40987a8c7c3acd",
+        "sha256": "ac58607739258f84bcfa3ca1dac5cfff91f264135a9ade70893f4d2bae826ff3",
         "os": "macos",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-pc-windows-msvc.zip",
+        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-pc-windows-msvc.zip",
         "file": "ast-grep.exe",
-        "sha256": "6a0f389cd8bbf15ff29231fedf728c08e1be414ffc88389d03732415c4110c5e",
+        "sha256": "6b7802e86c7a954222471320ddcceea1937d8f1932667bec2e0a0dbd815d9de5",
         "os": "windows",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-pc-windows-msvc.zip",
         "file": "ast-grep.exe",
-        "sha256": "1f27ff60ee033bdfe5d7ea781a869e410b2d882d6c84a6afea8280fc4bbf0716",
+        "sha256": "815abb95d923b4468dc5cae419b8e5af337de2622711cff51545539294114295",
         "os": "windows",
         "cpu": "x86_64"
       }
@@ -180,49 +180,49 @@
     "binaries": [
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-unknown-linux-gnu.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-gnu.zip",
         "file": "dprint",
-        "sha256": "72a5d3852aec6b0017f0cc67b10f397d104f312274dc26783bca501df77fb185",
+        "sha256": "dc0552cdc704d35a2e107ea6fcc4be29204f591186ac23db0b9c24c7c6e8addd",
         "os": "linux",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-unknown-linux-gnu.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-gnu.zip",
         "file": "dprint",
-        "sha256": "3d2156e7b1efb45405257d55913d5ab640179673b9b10a4cd08dfea0c9f576d1",
+        "sha256": "86871d5d944a9bd8d8827226ccf9620aa02c8e8165f98c1e6199a301ebb6e44b",
         "os": "linux",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-apple-darwin.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-apple-darwin.zip",
         "file": "dprint",
-        "sha256": "40207235e18a3f23eb11a4c2b213d9febc0ee24aeefc5cea1363ff488e264a25",
+        "sha256": "49ff75bcaf8060fe291b9b10cb96ccf1e1aacaaf91e3a6c532a37620b0ef3dba",
         "os": "macos",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-apple-darwin.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-apple-darwin.zip",
         "file": "dprint",
-        "sha256": "e5da382d1aaa0485ef98aa8c12abe01fb83427b6db38d6a49e09d0fe9c7292a9",
+        "sha256": "21e7ff13f76fd3655713705a5dbfd188b9bc45f998a274093c4f38e774c7e1b7",
         "os": "macos",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-pc-windows-msvc.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-pc-windows-msvc.zip",
         "file": "dprint.exe",
-        "sha256": "507b9e1659103d8117561bca17f4f06888420be40eea9d9e5bd1f35953b2c2bd",
+        "sha256": "7881ab750c12eb436c255a9df83d42335ea7316ac03d8aa9d73e73ff3355c628",
         "os": "windows",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip",
         "file": "dprint.exe",
-        "sha256": "0af2c2f3abd140902a2c901377d1316956f94e59d4ba5f080e6209626aa05ba5",
+        "sha256": "4445c286bcd014c72f2798f0a2390063caa6fbb78f49d7e54fa74b8c6f296073",
         "os": "windows",
         "cpu": "x86_64"
       }
@@ -271,41 +271,41 @@
     "binaries": [
       {
         "kind": "archive",
-        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_linux_arm64.tar.gz",
+        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.2/jactionlint_2.7.2_linux_arm64.tar.gz",
         "file": "jactionlint",
-        "sha256": "a299fff0ccb1aafe4b34ad28912ba0325a45f712ead9cff7ed1a833f3ba78f74",
+        "sha256": "f12a21e1cee09c399eb74be4f949c046efe8a4662af872e2ef95e432611eaf0f",
         "os": "linux",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_linux_amd64.tar.gz",
+        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.2/jactionlint_2.7.2_linux_amd64.tar.gz",
         "file": "jactionlint",
-        "sha256": "4aea8bb6a67b0a08820d6990a9abcede410ceff0b357d51ae6c854840a53fdbb",
+        "sha256": "6b5a37621126f35ff232f1f05fe1967e737e54365f1e76dd57a6016df1dd55fa",
         "os": "linux",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_darwin_arm64.tar.gz",
+        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.2/jactionlint_2.7.2_darwin_arm64.tar.gz",
         "file": "jactionlint",
-        "sha256": "963e891df3b04f4144ce1add18fcb3e7d54d2b56c9d8f2f4546eaadd29960bd7",
+        "sha256": "f7bc3de68558806d455a986b453a5c8a00181320199aff81e1888b2baddb6f08",
         "os": "macos",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_darwin_amd64.tar.gz",
+        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.2/jactionlint_2.7.2_darwin_amd64.tar.gz",
         "file": "jactionlint",
-        "sha256": "4da430868f461f8bff338bf2abadbbae1b7efe2b69113df2cd8f2c01c3fbcdd8",
+        "sha256": "2e9052986882cdb738c82835ad55ae1f960099efc8c455d8bb659e6a53565742",
         "os": "macos",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_windows_amd64.zip",
+        "url": "https://github.com/jdx/jactionlint/releases/download/v2.7.2/jactionlint_2.7.2_windows_amd64.zip",
         "file": "jactionlint.exe",
-        "sha256": "acf967bc9d07d2094ceb5b7a66f437cc5621dd9d58e3f3b63834e682ef72c21d",
+        "sha256": "157653fd89b3e00dd147bfe5bd668d9f9adf77106a71b66df41cddcbb10a13ec",
         "os": "windows",
         "cpu": "x86_64"
       }
@@ -447,49 +447,49 @@
     "binaries": [
       {
         "kind": "archive",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-unknown-linux-musl.tar.gz",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz",
         "file": "uv-aarch64-unknown-linux-musl/uv",
-        "sha256": "1ab3f15aa9ab8bb856dc183edd2348e4e0f6ec26733d89e3ebd1de4f4611c66f",
+        "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
         "os": "linux",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-unknown-linux-gnu.tar.gz",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-gnu.tar.gz",
         "file": "uv-x86_64-unknown-linux-gnu/uv",
-        "sha256": "7102a7a85acbd33cd847451ead0b1e955ce28029e17ddb6bcc2bbc35f8fa2595",
+        "sha256": "0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab",
         "os": "linux",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-apple-darwin.tar.gz",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-apple-darwin.tar.gz",
         "file": "uv-aarch64-apple-darwin/uv",
-        "sha256": "698daab0890891db80485b6f400c1952b322c651f0a2a0213ce933da91e6a368",
+        "sha256": "fd5de59c5e2bb987ee79ecfc4176973a0ad0befa8a8833e2dbf09a17678a6c21",
         "os": "macos",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-apple-darwin.tar.gz",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-apple-darwin.tar.gz",
         "file": "uv-x86_64-apple-darwin/uv",
-        "sha256": "6d070845aa31c6733cc1e6e1900ffbbbfbaad6069a5a52a6ce5f745f179c9c3b",
+        "sha256": "75e3ab5a3697d6dcc63c1a164d22e1737b7f3d14f81ee0a139eae6727f95def5",
         "os": "macos",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-pc-windows-msvc.zip",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-pc-windows-msvc.zip",
         "file": "uv.exe",
-        "sha256": "9324c585d3f3def97fb20f5964bb30c10356243dc814c334e2b053e40ce3078f",
+        "sha256": "3992b7145b046670430ef0b7797c6df30072f934c944cc3cd0ef67630eef2055",
         "os": "windows",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
         "file": "uv.exe",
-        "sha256": "6590eab7ee7abf178b34ac8213e3b9ecff61c79c04a4f84cc381481cd0269113",
+        "sha256": "acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c",
         "os": "windows",
         "cpu": "x86_64"
       }
