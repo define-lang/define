@@ -51,7 +51,7 @@ pub(crate) fn field_name_word(source: &[u8]) -> FieldNameWord {
     // after it, so checking only valid field-name characters answers both the
     // length and validity without testing uppercase letters, `-`, or `.`.
     if let Some(&chunk) = source.first_chunk::<WIDTH>() {
-        let vector = u8x32::new(chunk);
+        let vector = u8x32::from_array(chunk);
         let lowercase = in_range_mask(vector, b'a', b'z');
         let digits = in_range_mask(vector, b'0', b'9');
         let underscores = byte_mask(vector, b'_');
@@ -110,7 +110,7 @@ pub(crate) fn line_feed_and_spaces(source: &[u8]) -> Option<(usize, u8)> {
     // Indentation is almost always shorter than one vector, which then finds
     // its end and the byte after it.
     if let Some(&chunk) = after.first_chunk::<WIDTH>() {
-        let non_spaces = !byte_mask(u8x32::new(chunk), b' ');
+        let non_spaces = !byte_mask(u8x32::from_array(chunk), b' ');
         if non_spaces != 0 {
             let spaces = non_spaces.trailing_zeros() as usize;
             return Some((spaces, after[spaces]));
@@ -171,7 +171,7 @@ pub(crate) fn number_word(source: &[u8]) -> NumberWord {
     // Almost every number contains only digits, `-`, and `.` and fits in one
     // vector with the byte after it, which then answers both length and kind.
     if let Some(&chunk) = source.first_chunk::<WIDTH>() {
-        let vector = u8x32::new(chunk);
+        let vector = u8x32::from_array(chunk);
         let digits = in_range_mask(vector, b'0', b'9');
         let minuses = byte_mask(vector, b'-');
         let dots = byte_mask(vector, b'.');
@@ -268,7 +268,7 @@ pub(crate) fn enum_word(source: &[u8]) -> EnumWord {
     // after it, so checking only uppercase letters, digits, and `_` answers
     // both length and validity.
     if let Some(&chunk) = source.first_chunk::<WIDTH>() {
-        let ends = !valid_enum_character_mask(u8x32::new(chunk));
+        let ends = !valid_enum_character_mask(u8x32::from_array(chunk));
         if ends != 0 {
             let length = ends.trailing_zeros() as usize;
             // `source[length]` is not an uppercase letter, digit, or `_`, so
@@ -315,7 +315,7 @@ fn word_length(
 ) -> usize {
     let (chunks, remainder) = source.as_chunks::<WIDTH>();
     for (index, &chunk) in chunks.iter().enumerate() {
-        let ends = !included_mask(u8x32::new(chunk));
+        let ends = !included_mask(u8x32::from_array(chunk));
         if ends != 0 {
             return index * WIDTH + ends.trailing_zeros() as usize;
         }
@@ -327,7 +327,7 @@ fn word_length(
         // Loading the last 32 bytes, which overlap bytes already scanned, is
         // faster than copying the remainder into a zeroed array.
         Some(&last_chunk) => {
-            let ends = !included_mask(u8x32::new(last_chunk)) >> (WIDTH - remainder.len());
+            let ends = !included_mask(u8x32::from_array(last_chunk)) >> (WIDTH - remainder.len());
             if ends == 0 {
                 remainder.len()
             } else {
