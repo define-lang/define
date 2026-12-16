@@ -22,5 +22,5 @@ def pyo3_extension(name, **kwargs):
         name = name,
         cc_runtime_linkage = "static",
         lint_config = lint_config(),
-        **kwargs
+        **kwargs,
     )
