@@ -59,9 +59,8 @@ local_path_override(
 # the dependency is in another repository, such as the uv hub's protobuf
 # library. The empty library imports patch adds the root only for such a
 # dependency in the same repository.
-# TODO: Remove the empty library imports patch once rules_py stops adding the
-# root of a py_library without sources or data for a dependency in another
-# repository.
+# TODO: Remove the empty library imports patch once rules_py merges
+# https://github.com/aspect-build/rules_py/pull/1803.
 single_version_override(
     module_name = "rules_py",
     patch_strip = 1,
