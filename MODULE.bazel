@@ -66,8 +66,8 @@ local_path_override(
 # Python can't follow python.exe to its standard library. The Windows venv bin
 # symlinks patch makes them relative symlinks through the runfiles directory
 # again, which remote execution keeps as symlinks.
-# TODO: Remove the Windows venv bin symlinks patch once rules_py's Windows
-# venvs find the standard library under remote execution.
+# TODO: Remove the Windows venv bin symlinks patch once rules_py fixes
+# https://github.com/aspect-build/rules_py/issues/1804.
 single_version_override(
     module_name = "rules_py",
     patch_strip = 1,
