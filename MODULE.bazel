@@ -18,7 +18,7 @@ bazel_dep(name = "llvm", version = "0.8.27")
 bazel_dep(name = "protobuf", version = "37.0")
 bazel_dep(name = "protovalidate", version = "1.3.0")
 bazel_dep(name = "re2", version = "2025-11-05")
-bazel_dep(name = "rules_py", version = "2.0.0-alpha.11")
+bazel_dep(name = "rules_py", version = "2.0.0-rc1")
 bazel_dep(name = "rules_buf", version = "0.6.1")
 bazel_dep(name = "rules_multitool", version = "1.11.1")
 bazel_dep(name = "aspect_rules_js", version = "3.6.1")
@@ -53,34 +53,19 @@ local_path_override(
     path = "vendored/re2",
 )
 
-# Windows free-threaded CPython's headers need Py_GIL_DISABLED defined for
-# extensions to compile for the interpreter's ABI, which the free-threaded
-# headers patch adds.
-# TODO: Remove the free-threaded headers patch once rules_py merges
-# https://github.com/aspect-build/rules_py/pull/1611.
-# The interpreter repository leaves out all bytecode, so every Python process
-# compiles the standard library from source. The precompiled stdlib patch
-# compiles the standard library once with bytecode that never goes stale.
-# TODO: Remove the precompiled stdlib patch once rules_py merges
-# https://github.com/aspect-build/rules_py/pull/1620.
 # A py_library with neither sources nor data puts nothing at its repository's
-# root, yet adds that root to sys.path, and Python 3.15 reports every .pth path
-# that does not exist. The empty library imports patch leaves that root out.
-# TODO: Remove the empty library imports patch once rules_py merges
-# https://github.com/aspect-build/rules_py/pull/1673.
-# The win32 wheel tag means 32-bit x86, so it must not match x86_64 targets.
-# Otherwise Hypothesis can load a 32-bit extension in a 64-bit interpreter.
-git_override(
+# root, and Python 3.15 reports every .pth path that does not exist. rules_py
+# still adds that root when any dependency lacks rules_py's PyInfo, even when
+# the dependency is in another repository, such as the uv hub's protobuf
+# library. The empty library imports patch adds the root only for such a
+# dependency in the same repository.
+# TODO: Remove the empty library imports patch once rules_py stops adding the
+# root of a py_library without sources or data for a dependency in another
+# repository.
+single_version_override(
     module_name = "rules_py",
-    commit = "0f6bd3be5095a2c2b7fcc4d532a07d5c498ca5dd",
     patch_strip = 1,
-    patches = [
-        "//tools/patches:rules_py_windows_free_threaded_headers.patch",
-        "//tools/patches:rules_py_precompiled_stdlib.patch",
-        "//tools/patches:rules_py_empty_library_imports.patch",
-        "//tools/patches:rules_py_windows_wheel_arch.patch",
-    ],
-    remote = "https://github.com/aspect-build/rules_py.git",
+    patches = ["//tools/patches:rules_py_empty_library_imports.patch"],
 )
 
 # Each tool registers one toolchain for its execution platform and one for its
