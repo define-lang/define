@@ -61,10 +61,20 @@ local_path_override(
 # dependency in the same repository.
 # TODO: Remove the empty library imports patch once rules_py merges
 # https://github.com/aspect-build/rules_py/pull/1803.
+# On Windows, rules_py makes the python.exe and DLLs in a venv's bin/ directory
+# file symlinks. Remote execution copies a file symlink as a plain file, so
+# Python can't follow python.exe to its standard library. The Windows venv bin
+# symlinks patch makes them relative symlinks through the runfiles directory
+# again, which remote execution keeps as symlinks.
+# TODO: Remove the Windows venv bin symlinks patch once rules_py's Windows
+# venvs find the standard library under remote execution.
 single_version_override(
     module_name = "rules_py",
     patch_strip = 1,
-    patches = ["//tools/patches:rules_py_empty_library_imports.patch"],
+    patches = [
+        "//tools/patches:rules_py_empty_library_imports.patch",
+        "//tools/patches:rules_py_windows_venv_bin_symlinks.patch",
+    ],
 )
 
 # Each tool registers one toolchain for its execution platform and one for its

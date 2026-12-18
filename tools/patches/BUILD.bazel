@@ -7,6 +7,7 @@ exports_files([
     "pyyaml_without_libyaml.patch",
     "rules_multitool_target_toolchains.patch",
     "rules_py_empty_library_imports.patch",
+    "rules_py_windows_venv_bin_symlinks.patch",
     "rules_rust_coverage_collector_flag.patch",
     "rules_rust_msvc_link_inputs.patch",
     "rules_rust_msvc_lld_link.patch",
