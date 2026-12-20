@@ -28,7 +28,7 @@ bazel_dep(name = "rules_nodejs", version = "6.7.7")
 bazel_dep(name = "rules_android", version = "0.8.3")  # Fix build breakage
 bazel_dep(name = "rules_foreign_cc", version = "0.17.0")  # Bazel 9 compat
 bazel_dep(name = "with_cfg.bzl", version = "1.1.0")  # incompatible_stop_exporting_language_modules
-bazel_dep(name = "hermetic_launcher", version = "0.0.18")  # Windows test launcher fixes
+bazel_dep(name = "hermetic_launcher", version = "1.0.0")  # Windows test launcher fixes
 
 # protobuf's Python libraries in //python add a python/python import path,
 # where nothing exists, and Python 3.15 reports every .pth path that does not
