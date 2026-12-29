@@ -1478,12 +1478,12 @@
         {
           "importpath": "google.golang.org/genproto/googleapis/bytestream",
           "sha256": "4f75172660a27b74879c76b2b64897dcbd8d6b84700e45bf4195fa50da7dbbe3",
-          "version": "v0.0.0-20261214173527-5f09e1c32006"
+          "version": "v0.0.0-20261221170044-6871568f69e5"
         },
         {
           "importpath": "google.golang.org/genproto/googleapis/rpc",
           "sha256": "cc87a436b5812cd113ef688ec9252354ecd570f2f58095ad3d1d45e0a4a15f1a",
-          "version": "v0.0.0-20261214173527-5f09e1c32006"
+          "version": "v0.0.0-20261221170044-6871568f69e5"
         },
         {
           "importpath": "google.golang.org/grpc",
