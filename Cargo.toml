@@ -179,6 +179,10 @@ same_name_method = "allow"
 # BinaryOperator.Add(), only when the variant has braces, even empty ones.
 empty_enum_variants_with_brackets = "allow"
 
+# must_use_candidate asks for #[must_use] on functions whose names already
+# explain why their results matter.
+must_use_without_reason = "allow"
+
 # --- restriction lints for code that is not published or not no_std ---
 
 # The crates are not published, so their types need no #[non_exhaustive].
