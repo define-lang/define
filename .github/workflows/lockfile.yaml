@@ -12,6 +12,9 @@ on:
       - "**/MODULE.bazel"
       # The crate extension records facts from Cargo.lock in MODULE.bazel.lock.
       - Cargo.lock
+      # Gazelle's go_deps extension records facts from each go.mod in
+      # MODULE.bazel.lock.
+      - "**/go.mod"
 
 permissions: {}
 
