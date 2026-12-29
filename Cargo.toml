@@ -5,7 +5,7 @@ resolver = "3"
 [workspace.package]
 edition = "2024"
 publish = false
-rust-version = "1.100"
+rust-version = "1.101"
 
 [workspace.dependencies]
 askama = "=0.16.1"
@@ -178,6 +178,10 @@ same_name_method = "allow"
 # pyo3 gives each variant of an enum a class that Python constructs, such as
 # BinaryOperator.Add(), only when the variant has braces, even empty ones.
 empty_enum_variants_with_brackets = "allow"
+
+# must_use_candidate asks for #[must_use] on functions whose names already
+# explain why their results matter.
+must_use_without_reason = "allow"
 
 # --- restriction lints for code that is not published or not no_std ---
 
