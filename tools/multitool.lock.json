@@ -180,49 +180,49 @@
     "binaries": [
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-gnu.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-aarch64-unknown-linux-gnu.zip",
         "file": "dprint",
-        "sha256": "dc0552cdc704d35a2e107ea6fcc4be29204f591186ac23db0b9c24c7c6e8addd",
+        "sha256": "8044ecff93d4e2f1f4c1bc54eef59d2b2a6dbf04d2f7a1c363b7bc13726eaee6",
         "os": "linux",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-gnu.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-x86_64-unknown-linux-gnu.zip",
         "file": "dprint",
-        "sha256": "86871d5d944a9bd8d8827226ccf9620aa02c8e8165f98c1e6199a301ebb6e44b",
+        "sha256": "ad35291c4ebbb00541464f74ad47691e265e8d096f17d6a47ad32f853a75ab2b",
         "os": "linux",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-apple-darwin.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-aarch64-apple-darwin.zip",
         "file": "dprint",
-        "sha256": "49ff75bcaf8060fe291b9b10cb96ccf1e1aacaaf91e3a6c532a37620b0ef3dba",
+        "sha256": "81af5adc3d9e5a18a039946b5f2e8ae2f3f429e91b908a7c42b9ef7a962d653e",
         "os": "macos",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-apple-darwin.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-x86_64-apple-darwin.zip",
         "file": "dprint",
-        "sha256": "21e7ff13f76fd3655713705a5dbfd188b9bc45f998a274093c4f38e774c7e1b7",
+        "sha256": "630418f2b77acfe36d1ecfd18814ead3cf94be129c79ee7b0c6c4dc8dd623459",
         "os": "macos",
         "cpu": "x86_64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-pc-windows-msvc.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-aarch64-pc-windows-msvc.zip",
         "file": "dprint.exe",
-        "sha256": "7881ab750c12eb436c255a9df83d42335ea7316ac03d8aa9d73e73ff3355c628",
+        "sha256": "970e0da704d7bc9b2cb76d4d932b30fe2f48ac5732168d0ee8674b1ce2d0dfd8",
         "os": "windows",
         "cpu": "arm64"
       },
       {
         "kind": "archive",
-        "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-x86_64-pc-windows-msvc.zip",
         "file": "dprint.exe",
-        "sha256": "4445c286bcd014c72f2798f0a2390063caa6fbb78f49d7e54fa74b8c6f296073",
+        "sha256": "7ea575c27b43c69df531bb77cf9ae81e907e7d0e339433a75c477c5a4c40375b",
         "os": "windows",
         "cpu": "x86_64"
       }
